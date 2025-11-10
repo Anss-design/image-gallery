@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="pixel_vault.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelVault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-header">
+        <div class="header-container">
+            <div class="logo"><a href="index.html">PixelVault</a></div>
+            <input type="text" id="search-input" placeholder="Search images...">
+        </div>
+        <div class="header">
+            <h1>HELLO! WELCOME TO OUR PHOTO GALLERY<br>WITH CREATIVE & UNIQUE STYLE</h1>
+            <div class="categories">
+                <a onclick="filterImages('Photography')">Photography</a><i class="ri-gemini-fill"></i>
+                <a onclick="filterImages('Travel')">Travel</a><i class="ri-gemini-fill"></i>
+                <a onclick="filterImages('Nature')">Nature</a><i class="ri-gemini-fill"></i>
+                <a onclick="filterImages('Fashion')">Fashion</a><i class="ri-gemini-fill"></i>
+                <a onclick="filterImages('Lifestyle')">Lifestyle</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="masonry-container" id="image-grid"></div>
+
+    <div class="modal" id="image-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <img id="modal-image" src="" alt="">
+            <div class="owner" id="image-owner"></div>
+            <button class="download-button" onclick="showDownloadOptions()">Download</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
